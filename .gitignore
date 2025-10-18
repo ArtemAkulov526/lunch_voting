@@ -1,0 +1,4 @@
+*.PNG
+.env
+smth.txt
+test_api/__pycache__
